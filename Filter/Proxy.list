@@ -98,5 +98,4 @@ DOMAIN,teams.events.data.microsoft.com
 DOMAIN-SUFFIX,msftconnecttest.com
 # ------
 # > Google Play
-DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,googleusercontent.com

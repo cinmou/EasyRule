@@ -4,8 +4,6 @@ DOMAIN-KEYWORD,claude
 DOMAIN-KEYWORD,openai
 
 # Mistral
-DOMAIN,chat.mistral.ai
-DOMAIN,console.mistral.ai
 DOMAIN-SUFFIX,mistral.ai
 
 
