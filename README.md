@@ -7,5 +7,5 @@
 | Proxy | 自定义代理 | [Raw](https://raw.githubusercontent.com/cinmou/simple-rule/main/Filter/Proxy.list) |
 | China | 自定义直连 | [Raw](https://raw.githubusercontent.com/cinmou/simple-rule/main/Filter/China.list) |
 | Reject | 自定义拦截 | [Raw](https://raw.githubusercontent.com/cinmou/simple-rule/main/Filter/Reject.list) |
-| AI | 自定义 AI 分流 | [Raw](https://raw.githubusercontent.com/cinmou/simple-rule/main/Filter/AI.list) |
+| Services | 自定义服务分流 | [Raw](https://raw.githubusercontent.com/cinmou/simple-rule/main/Filter/Services.list) |
 | Nintendo | 任天堂服务分流 | [Raw](https://raw.githubusercontent.com/cinmou/simple-rule/main/Filter/Nintendo.list) |
